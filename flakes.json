@@ -5,6 +5,11 @@
     "repo_url": "https://github.com/Saladin1812/flake-store-flakes/tree/main/bevy-rust"
   },
   {
+    "name": "bun-nodejs",
+    "description": "Bun and Node.js development shell with GitHub Actions linting and lockfile checks",
+    "repo_url": "https://github.com/Saladin1812/flake-store-flakes/tree/main/bun-nodejs"
+  },
+  {
     "name": "fvm-flutter-emulator",
     "description": "Android Emulator evironment works with fvm + flutter, included options for better compatibility, make sure to edit build.gradle.kts for cmake and other version conflicts !",
     "repo_url": "https://github.com/Saladin1812/flake-store-flakes/tree/main/fvm-flutter-emulator"
